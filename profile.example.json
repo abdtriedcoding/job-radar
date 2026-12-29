@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "name": "Alex Morgan",
+    "email": "alex.morgan@example.com",
+    "phone": "+1 555-0100",
+    "location": "Remote / London, UK",
+    "city_short": "London, UK",
+    "timezone": "UTC (flexible EU/US overlap)",
+    "years_experience": "~3 years",
+    "experience_integer": 3,
+    "notice_period": "Immediate / 0 days",
+    "work_auth_remote": "Authorized in home country; available globally via EOR (Deel/Remote) or B2B contractor; open to relocation for strong offers.",
+    "current_comp": "Not specified",
+    "expected_comp": "Competitive market rate",
+    "intl_rate_note": "Flexible to role budget & region (EOR FTE or long-term B2B contractor).",
+    "english_proficiency": "Fluent (written & spoken, async & client-facing)",
+    "portfolio_url": "https://example.dev/",
+    "linkedin_url": "https://www.linkedin.com/in/example",
+    "github_url": "https://github.com/example/flagship-project",
+    "flagship_project_name": "your flagship project",
+    "relocation_note": "Open to remote worldwide or relocation for strong offers.",
+    "short_intro": "Full-stack engineer with ~3 years building production web applications end to end with modern TypeScript, React, Node.js, and PostgreSQL.",
+    "excluded_onsite_cities": []
+  },
+  "resumes": {
+    "directory": "data/resumes",
+    "tracks": {
+      "Frontend": "resume_frontend.pdf",
+      "Backend": "resume_backend.pdf",
+      "FullStack": "resume_fullstack.pdf",
+      "AI (FullStack)": "resume_fullstack.pdf"
+    }
+  },
+  "email_proof": {
+    "experience_phrase": "3 years",
+    "intl_availability_line": "Before you read further, I'm available immediately for full-time remote (EOR) or B2B contract — and open to relocating if there's a strong fit.",
+    "intl_closing": "I've attached my resume. Happy to share a quick demo or jump on an intro call if there's a fit — I'm available immediately.",
+    "local_closing": "I'm available to join immediately and have attached my resume. Happy to jump on a quick conversation if there's a fit.",
+    "agency_intro_hook": "I came across {name} while looking for small product studios shipping modern web apps for client teams.",
+    "agency_availability_line": "I'm immediately available for full-time remote (EOR), long-term contractor, or relocation if there's a strong fit.",
+    "agency_background": "Over the past 3 years, I've built production web applications end to end — frontend interfaces, APIs, and relational databases — for product teams and clients.",
+    "agency_ask": "If you ever need extra engineering bandwidth for upcoming client builds, I'd love to help.",
+    "agency_closing": "I've attached my resume. Happy to share a quick demo, take a small paid test ticket, or hop on a short intro call — no pressure either way.",
+    "followup_agency_t1": "Still happy to help {name} with full-stack engineering or applied AI builds — available immediately with flexible overlap.",
+    "followup_agency_t2": "Final quick note from me — I won't crowd your inbox. If {name} ever needs extra engineering bandwidth down the line, feel free to keep my details handy.",
+    "followup_job_t1": "Just following up briefly on my application for the {title} role at {name}. I'm immediately available and excited about what your team is building.",
+    "followup_job_t2": "One last quick check-in on the {title} opening at {name}. Totally understand if you've moved forward with other candidates — wishing the team the best with the hire!",
+    "dm_agency_note": "Hi {first} - emailed {name} a quick intro. I'm a full-stack engineer available immediately for remote/contract builds. Open to connecting?",
+    "dm_job_note": "Hi {first} - applied for {title} at {name}. Would love to connect about the role!",
+    "bold_phrases": [
+      "available immediately",
+      "available to join immediately"
+    ],
+    "tracks": {
+      "Frontend": {
+        "hook": "polished, fast frontend product work is exactly the kind of engineering I enjoy most",
+        "background": "Over the past 3 years, I've shipped production React, TypeScript, and modern web interfaces focused on performance, accessibility, and clean component architecture.",
+        "connection": "I think this role needs someone who can own fast, reliable user interfaces end to end — that maps closely to my experience."
+      },
+      "Backend": {
+        "hook": "shipping reliable APIs and clean data layers is exactly the kind of engineering I enjoy most",
+        "background": "Over the past 3 years, I've built production REST APIs backed by relational databases, caching, and authentication for multi-user web applications.",
+        "connection": "I think this role needs someone who can own pragmatic APIs and scalable data models — that maps closely to my experience."
+      },
+      "AI (FullStack)": {
+        "hook": "building practical AI features inside real web products is exactly the kind of work I enjoy most",
+        "background": "Over the past 3 years, I've built full-stack web products and integrated LLM/AI workflows end to end — from retrieval and streaming UX to reliable backend pipelines.",
+        "connection": "I think this role needs someone who ships full-stack AI features into production — that maps closely to my experience."
+      },
+      "FullStack": {
+        "hook": "end-to-end product engineering, from UI through APIs and data, is exactly what I enjoy most",
+        "background": "Over the past 3 years, I've shipped full-stack web products end to end — modern frontend interfaces, backend APIs, databases, and automated tests.",
+        "connection": "I think this role needs someone who can take features cleanly from UI through API to database — that maps closely to my experience."
+      }
+    }
+  },
+  "search": {
+    "role_keywords": ["Full Stack", "Frontend", "Backend", "Software Engineer", "Product Engineer", "AI Engineer"],
+    "core_skills": ["TypeScript", "JavaScript", "React", "Next.js", "Node.js", "PostgreSQL"],
+    "excluded_stacks": ["Java/Spring Boot", ".NET/C#", "PHP/Laravel", "SAP/Salesforce"],
+    "markets": ["intl_remote", "agency", "india_backup"],
+    "min_yoe": 0,
+    "max_yoe": 4,
+    "india_salary_floor_inr": 0
+  },
+  "paths": {
+    "legacy_reconcile": {
+      "linkedin_csv": "",
+      "instahyre_dir": "",
+      "wellfound_dir": "",
+      "naukri_json": ""
+    }
+  }
+}
